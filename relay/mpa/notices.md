@@ -2,18 +2,10 @@
 
 Official listing: https://www.mpa.gov.sg/home?type=port+marine+notices
 
-## [PORT MARINE NOTICE NO. 152 OF 2026 - DEPLOYMENT AND DEMOBILISATION OF UNDERWATER NOISE SENSOR](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-152-of-2026-deployment-and-demobilisation-of-underwater-noise-sensor)
+## [PORT MARINE NOTICE NO. 153 OF 2026 - SCHEDULED MAINTENANCE FOR ICA SYSTEM (09 DEC 2026)](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-153-of-2026-scheduled-maintenance-for-ica-system-09-dec-2026)
 
-Published 25 Nov 2026
+Published 09 DEC 2026
 
-## [PORT MARINE NOTICE NO. 152 OF 2026 - DEPLOYMENT AND DEMOBILISATION OF UNDERWATER NOISE SENSOR](https://www.mpa.gov.sg/api/media/9652b1f2-5667-4381-beb7-b3ad917d5da6/pn26-152.pdf)
+## [PORT MARINE NOTICE NO. 153 OF 2026 - SCHEDULED MAINTENANCE FOR ICA SYSTEM (09 DEC 2026)](https://www.mpa.gov.sg/api/media/0358859d-4be5-4dbe-9797-ed2d655c1490/pn26-153.pdf)
 
-Published 25 Nov 2026
-
-## [PORT MARINE NOTICE NO. 151 OF 2026 - SOIL INVESTIGATION WORKS AT HARBOURFRONT CENTRE AREA](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-151-of-2026-soil-investigation-works-at-harbourfront-centre-area)
-
-Published 25 Nov 2026
-
-## [PORT MARINE NOTICE NO. 151 OF 2026 - SOIL INVESTIGATION WORKS AT HARBOURFRONT CENTRE AREA](https://www.mpa.gov.sg/api/media/26e26a0f-bb9c-4223-8194-f6f952c6f2bd/pn26-151.pdf)
-
-Published 25 Nov 2026
+Published 30 Nov 2026
