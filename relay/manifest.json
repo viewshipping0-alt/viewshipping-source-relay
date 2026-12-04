@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-03T13:23:59Z",
+  "generated_at": "2026-12-04T08:37:32Z",
   "purpose": "Validated official-source snapshots for the ViewShipping Intelligence Relay Bridge",
   "schema_version": 1,
   "sources": {
     "brazil_chm": {
       "fetched_at": null,
       "files": {},
-      "last_attempt_at": "2026-12-03T13:23:54Z",
+      "last_attempt_at": "2026-12-04T08:37:26Z",
       "last_attempt_error": "Brazil CHM live and official-history fallbacks failed. direct JSON discovery: No valid official CHM avradio JSON found in recent monthly directories | history fallback: Browser page lacked required warning markers at https://www.marinha.mil.br/chm/dados-do-segnav-avradio-historico/historico-2026",
       "last_attempt_status": "failed",
       "status": "unavailable"
     },
     "mpa_singapore": {
-      "fetched_at": "2026-12-03T13:23:59Z",
+      "fetched_at": "2026-12-04T08:37:32Z",
       "files": {
         "html": "mpa/notices.html",
         "markdown": "mpa/notices.md"
       },
-      "item_count": 4,
-      "message": "Validated 4 dated official Port Marine Notices",
+      "item_count": 5,
+      "message": "Validated 5 dated official Port Marine Notices",
       "official_url": "https://www.mpa.gov.sg/home?type=port+marine+notices",
       "sha256": {
-        "html": "2113f3a7a956bbdafc140bf624f4f4553458ab38a22bedc54913328af69b72a3",
-        "markdown": "b47a2a054814bc2b0a4e95dec6980ddce9df953cd3109dc89ad4b36f283ac8c1"
+        "html": "e92a1166aa4096913f1f423200bd1044db3ced10834a04e58d5133c7b3e0de87",
+        "markdown": "bb97255b986d4020e952727bad2af35e732dbbf757fe126f01a432e3c9a6d453"
       },
       "status": "ok"
     },
     "panama_canal": {
-      "fetched_at": "2026-12-03T13:23:54Z",
+      "fetched_at": "2026-12-04T08:37:27Z",
       "files": {
         "page": "panama/advisories.html"
       },
@@ -35,7 +35,7 @@
       "message": "Validated 177 advisory references from the official table",
       "official_url": "https://pancanal.com/en/advisories-to-shipping/",
       "sha256": {
-        "page": "121258a9cbb6816b3072e833e7b75ffcaa93101ccb41a7a31b9e8380d59b27b7"
+        "page": "253cd428e76b361305463355369d04a3c9afc30b53be3abe7e696b562ed16909"
       },
       "status": "ok"
     }

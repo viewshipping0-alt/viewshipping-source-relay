@@ -17,3 +17,7 @@ Published 09 DEC 2026
 ## [PORT MARINE NOTICE NO. 153 OF 2026 - SCHEDULED MAINTENANCE FOR ICA SYSTEM (09 DEC 2026)](https://www.mpa.gov.sg/api/media/0358859d-4be5-4dbe-9797-ed2d655c1490/pn26-153.pdf)
 
 Published 30 Nov 2026
+
+## [PORT MARINE NOTICE NO. 100 OF 2026](https://www.mpa.gov.sg/media-centre/details/staying-safe-at-sea-during-the-monsoon-season-2026)
+
+Published 04 Dec 2026
