@@ -2,21 +2,21 @@
 
 Official listing: https://www.mpa.gov.sg/home?type=port+marine+notices
 
-## [PORT MARINE NOTICE NO. 155 OF 2026 - INSTALLATION OF COASTAL PROTECTION MEASURES ALONG THE EASTERN BASIN OF THE JURONG ISLAND ROAD LINK](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-155-of-2026-installation-of-coastal-protection-measures-along-the-eastern-basin-of-the-jurong-island-road-link)
+## [PORT MARINE NOTICE NO. 157 OF 2026 - DREDGING, DUMPING, MARINE CONSTRUCTION AND PILING WORKS FOR THE 2ND SINGAPORE LNG TERMINAL AT JURONG PORT (J13, J14 AND J15), PULAU DAMAR LAUT](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-157-of-2026-dredging-dumping-marine-construction-and-piling-works-for-the-2nd-singapore-lng-terminal-at-jurong-port-j13-j14-and-j15-pulau-damar-laut)
 
-Published 04 Dec 2026
+Published 10 Dec 2026
 
-## [PORT MARINE NOTICE NO. 155 OF 2026 - INSTALLATION OF COASTAL PROTECTION MEASURES ALONG THE EASTERN BASIN OF THE JURONG ISLAND ROAD LINK](https://www.mpa.gov.sg/api/media/374a1964-5beb-4f55-ab1a-f45967bcc961/pn26-155.pdf)
+## [PORT MARINE NOTICE NO. 157 OF 2026 - DREDGING, DUMPING, MARINE CONSTRUCTION AND PILING WORKS FOR THE 2ND SINGAPORE LNG TERMINAL AT JURONG PORT (J13, J14 AND J15), PULAU DAMAR LAUT](https://www.mpa.gov.sg/api/media/48bbefc5-f043-4c03-9ab8-606b8189d5bf/pn26-157.pdf)
 
-Published 04 Dec 2026
+Published 10 Dec 2026
 
-## [PORT MARINE NOTICE NO. 154 OF 2026 - MARINE SOIL INVESTIGATION WORKS AT JURONG ISLAND OFF ADVARIO HELIOS JETTY 1, 2 AND 3](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-154-of-2026-marine-soil-investigation-works-at-jurong-island-off-advario-helios-jetty-1-2-and-3)
+## [PORT MARINE NOTICE NO. 156 OF 2026 - PULAU UBIN SHORELINE AND MANGROVE RESTORATION WORKS](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-156-of-2026-pulau-ubin-shoreline-and-mangrove-restoration-works)
 
-Published 2 AND 2026
+Published 10 Dec 2026
 
-## [PORT MARINE NOTICE NO. 154 OF 2026 - MARINE SOIL INVESTIGATION WORKS AT JURONG ISLAND OFF ADVARIO HELIOS JETTY 1, 2 AND 3](https://www.mpa.gov.sg/api/media/ef258b08-13dc-431c-9461-be5aa34c5cf5/pn26-154.pdf)
+## [PORT MARINE NOTICE NO. 156 OF 2026 - PULAU UBIN SHORELINE AND MANGROVE RESTORATION WORKS](https://www.mpa.gov.sg/api/media/310eef81-2585-407d-831d-421ac4136cb1/pn26-156.pdf)
 
-Published 02 Dec 2026
+Published 10 Dec 2026
 
 ## [PORT MARINE NOTICE NO. 100 OF 2026](https://www.mpa.gov.sg/media-centre/details/staying-safe-at-sea-during-the-monsoon-season-2026)
 
