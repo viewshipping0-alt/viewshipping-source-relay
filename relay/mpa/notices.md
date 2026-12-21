@@ -2,6 +2,14 @@
 
 Official listing: https://www.mpa.gov.sg/home?type=port+marine+notices
 
+## [PORT MARINE NOTICE NO. 159 OF 2026 - REPAIR OF SINGAPORE FOOD AGENCY (SFA) REVETMENT AT ST. JOHN’S ISLAND](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-159-of-2026-repair-of-singapore-food-agency-sfa-revetment-at-st-johns-island)
+
+Published 21 Dec 2026
+
+## [PORT MARINE NOTICE NO. 159 OF 2026 - REPAIR OF SINGAPORE FOOD AGENCY (SFA) REVETMENT AT ST. JOHN’S ISLAND](https://www.mpa.gov.sg/api/media/95e0c3c0-9151-421d-84c8-f504551018fa/pn26-159.pdf)
+
+Published 21 Dec 2026
+
 ## [PORT MARINE NOTICE NO. 158 OF 2026 - MARINE PILING WORKS FOR FLOATING DATA CENTRE MODULE (FDCM) PROJECT TRITON AT LOYANG OFFSHORE SUPPLY BASE LOYANG CRESCENT](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-158-of-2026-marine-piling-works-for-floating-data-centre-module-fdcm-project-triton-at-loyang-offshore-supply-base-loyang-crescent)
 
 Published 14 Dec 2026
@@ -15,14 +23,6 @@ Published 14 Dec 2026
 Published 10 Dec 2026
 
 ## [PORT MARINE NOTICE NO. 157 OF 2026 - DREDGING, DUMPING, MARINE CONSTRUCTION AND PILING WORKS FOR THE 2ND SINGAPORE LNG TERMINAL AT JURONG PORT (J13, J14 AND J15), PULAU DAMAR LAUT](https://www.mpa.gov.sg/api/media/48bbefc5-f043-4c03-9ab8-606b8189d5bf/pn26-157.pdf)
-
-Published 10 Dec 2026
-
-## [PORT MARINE NOTICE NO. 156 OF 2026 - PULAU UBIN SHORELINE AND MANGROVE RESTORATION WORKS](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-156-of-2026-pulau-ubin-shoreline-and-mangrove-restoration-works)
-
-Published 10 Dec 2026
-
-## [PORT MARINE NOTICE NO. 156 OF 2026 - PULAU UBIN SHORELINE AND MANGROVE RESTORATION WORKS](https://www.mpa.gov.sg/api/media/310eef81-2585-407d-831d-421ac4136cb1/pn26-156.pdf)
 
 Published 10 Dec 2026
 
