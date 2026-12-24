@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-23T21:59:04Z",
+  "generated_at": "2026-12-24T02:38:45Z",
   "purpose": "Validated official-source snapshots for the ViewShipping Intelligence Relay Bridge",
   "schema_version": 1,
   "sources": {
     "brazil_chm": {
       "fetched_at": null,
       "files": {},
-      "last_attempt_at": "2026-12-23T21:58:57Z",
+      "last_attempt_at": "2026-12-24T02:38:37Z",
       "last_attempt_error": "Brazil CHM live and official-history fallbacks failed. direct JSON discovery: No valid official CHM avradio JSON found in recent monthly directories | history fallback: Browser page lacked required warning markers at https://www.marinha.mil.br/chm/dados-do-segnav-avradio-historico/historico-2026",
       "last_attempt_status": "failed",
       "status": "unavailable"
     },
     "mpa_singapore": {
-      "fetched_at": "2026-12-23T21:59:04Z",
+      "fetched_at": "2026-12-24T02:38:45Z",
       "files": {
         "html": "mpa/notices.html",
         "markdown": "mpa/notices.md"
@@ -21,13 +21,13 @@
       "message": "Validated 5 dated official Port Marine Notices",
       "official_url": "https://www.mpa.gov.sg/home?type=port+marine+notices",
       "sha256": {
-        "html": "e09f15adeafd1f7f1a5d77a58bebf30ed0384f8aaec3f5370b50b10f6ce4483a",
-        "markdown": "86b0a58f4bb3f8880bd97ccddc6e1ff01c02cb2e78bf38332d2e597418c571d2"
+        "html": "4e5876e2599fd7aa74bb76a017b7f796166596d09147ec44c495786801ed6f3a",
+        "markdown": "774ab7b8bb5e2546b520977d12d4d8e1b6c6603ed619b3bc3afe37cb63e1cf70"
       },
       "status": "ok"
     },
     "panama_canal": {
-      "fetched_at": "2026-12-23T21:58:57Z",
+      "fetched_at": "2026-12-24T02:38:38Z",
       "files": {
         "page": "panama/advisories.html"
       },
@@ -35,7 +35,7 @@
       "message": "Validated 177 advisory references from the official table",
       "official_url": "https://pancanal.com/en/advisories-to-shipping/",
       "sha256": {
-        "page": "9ebdc9f670e80cf133dab6918758d5c85f4582c4d216fc7e399c5dc3d9f3ae62"
+        "page": "38a84bcd02e003ad332b39cbed7aad37c7d8ceaf79c53992b940d1c704c24a1b"
       },
       "status": "ok"
     }
