@@ -10,14 +10,6 @@ Published 30 Dec 2026
 
 Published 30 Dec 2026
 
-## [PORT MARINE NOTICE NO. 164 OF 2026 - MARINE SOIL INVESTIGATION WORKS AT BENOI BASIN](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-164-of-2026-marine-soil-investigation-works-at-benoi-basin)
-
-Published 30 Dec 2026
-
-## [PORT MARINE NOTICE NO. 164 OF 2026 - MARINE SOIL INVESTIGATION WORKS AT BENOI BASIN](https://www.mpa.gov.sg/api/media/f06fe63c-7830-4742-9bca-142494a3a244/pn26-164.pdf)
-
-Published 30 Dec 2026
-
 ## [PORT MARINE NOTICE NO. 100 OF 2026](https://www.mpa.gov.sg/media-centre/details/staying-safe-at-sea-during-the-monsoon-season-2026)
 
 Published 04 Dec 2026
