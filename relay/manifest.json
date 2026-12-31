@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-30T21:23:47Z",
+  "generated_at": "2026-12-31T02:42:49Z",
   "purpose": "Validated official-source snapshots for the ViewShipping Intelligence Relay Bridge",
   "schema_version": 1,
   "sources": {
     "brazil_chm": {
       "fetched_at": null,
       "files": {},
-      "last_attempt_at": "2026-12-30T21:23:40Z",
+      "last_attempt_at": "2026-12-31T02:42:44Z",
       "last_attempt_error": "Brazil CHM live and official-history fallbacks failed. direct JSON discovery: No valid official CHM avradio JSON found in recent monthly directories | history fallback: Browser page lacked required warning markers at https://www.marinha.mil.br/chm/dados-do-segnav-avradio-historico/historico-2026",
       "last_attempt_status": "failed",
       "status": "unavailable"
     },
     "mpa_singapore": {
-      "fetched_at": "2026-12-30T21:23:47Z",
+      "fetched_at": "2026-12-31T02:42:49Z",
       "files": {
         "html": "mpa/notices.html",
         "markdown": "mpa/notices.md"
@@ -27,7 +27,7 @@
       "status": "ok"
     },
     "panama_canal": {
-      "fetched_at": "2026-12-30T21:23:40Z",
+      "fetched_at": "2026-12-31T02:42:44Z",
       "files": {
         "page": "panama/advisories.html"
       },
@@ -35,7 +35,7 @@
       "message": "Validated 177 advisory references from the official table",
       "official_url": "https://pancanal.com/en/advisories-to-shipping/",
       "sha256": {
-        "page": "ede86b6c445d1ada763da00dddd279f6ec3c1e20b196cbc69aa3b7760488765e"
+        "page": "0125e4b139f066ab99bffc22ba128c84cd31b32a63483e4ef18e61299a01cf94"
       },
       "status": "ok"
     }
