@@ -2,13 +2,13 @@
 
 Official listing: https://www.mpa.gov.sg/home?type=port+marine+notices
 
-## [PORT MARINE NOTICE NO. 165 OF 2026 - REVETMENT REPAIR WORKS AT POLICE COAST GUARD (PCG) LIM CHU KANG BASE](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-165-of-2026-revetment-repair-works-at-police-coast-guard-pcg-lim-chu-kang-base)
+## [PORT MARINE NOTICE NO. 166 OF 2026 - NOTICE ON PENALTIES FOR NON-COMPLIANCE OF PREVAILING IMMIGRATION PROCEDURES](https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-166-of-2026-notice-on-penalties-for-non-compliance-of-prevailing-immigration-procedures)
 
-Published 30 Dec 2026
+Published 31 Dec 2026
 
-## [PORT MARINE NOTICE NO. 165 OF 2026 - REVETMENT REPAIR WORKS AT POLICE COAST GUARD (PCG) LIM CHU KANG BASE](https://www.mpa.gov.sg/api/media/5d3bcee7-4cbb-4696-9f6c-da95d1d2811f/pn26-165.pdf)
+## [PORT MARINE NOTICE NO. 166 OF 2026 - NOTICE ON PENALTIES FOR NON-COMPLIANCE OF PREVAILING IMMIGRATION PROCEDURES](https://www.mpa.gov.sg/api/media/c7ab20d5-ee1d-4395-9017-787a832c4ecb/pn26-166.pdf)
 
-Published 30 Dec 2026
+Published 31 Dec 2026
 
 ## [PORT MARINE NOTICE NO. 100 OF 2026](https://www.mpa.gov.sg/media-centre/details/staying-safe-at-sea-during-the-monsoon-season-2026)
 

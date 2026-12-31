@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-31T02:42:49Z",
+  "generated_at": "2026-12-31T10:54:03Z",
   "purpose": "Validated official-source snapshots for the ViewShipping Intelligence Relay Bridge",
   "schema_version": 1,
   "sources": {
     "brazil_chm": {
       "fetched_at": null,
       "files": {},
-      "last_attempt_at": "2026-12-31T02:42:44Z",
+      "last_attempt_at": "2026-12-31T10:53:56Z",
       "last_attempt_error": "Brazil CHM live and official-history fallbacks failed. direct JSON discovery: No valid official CHM avradio JSON found in recent monthly directories | history fallback: Browser page lacked required warning markers at https://www.marinha.mil.br/chm/dados-do-segnav-avradio-historico/historico-2026",
       "last_attempt_status": "failed",
       "status": "unavailable"
     },
     "mpa_singapore": {
-      "fetched_at": "2026-12-31T02:42:49Z",
+      "fetched_at": "2026-12-31T10:54:03Z",
       "files": {
         "html": "mpa/notices.html",
         "markdown": "mpa/notices.md"
@@ -21,13 +21,13 @@
       "message": "Validated 3 dated official Port Marine Notices",
       "official_url": "https://www.mpa.gov.sg/home?type=port+marine+notices",
       "sha256": {
-        "html": "8c0e3c9b0c08b43553cc66ce99b209184270af8ad4fe3109ac4794c2f49155e8",
-        "markdown": "eb89353837479cb2f9b91f3682e990f4e984769f81d7809ef5869039cd156f27"
+        "html": "3f227a1cfd345b4a063d06b59e1d3e9131d051324aff86b44f0b49031e80f6a6",
+        "markdown": "6cc7431752419f72fc66107c7ac742fa88129eaeb0d3ff8d2cf10a82872be083"
       },
       "status": "ok"
     },
     "panama_canal": {
-      "fetched_at": "2026-12-31T02:42:44Z",
+      "fetched_at": "2026-12-31T10:53:56Z",
       "files": {
         "page": "panama/advisories.html"
       },
@@ -35,7 +35,7 @@
       "message": "Validated 177 advisory references from the official table",
       "official_url": "https://pancanal.com/en/advisories-to-shipping/",
       "sha256": {
-        "page": "0125e4b139f066ab99bffc22ba128c84cd31b32a63483e4ef18e61299a01cf94"
+        "page": "16735325991538a4fa397e663897321ba3931279eb082a9e7c04147b7c974830"
       },
       "status": "ok"
     }
